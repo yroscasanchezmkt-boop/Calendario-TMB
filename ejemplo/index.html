@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Boutique Luna · Plan de contenido Diciembre 2026 · The Marks Business</title>
+<style>
+:root{
+  --dmg:#013C4A; --mg:#034D59; --verd:#3FBAB5; --gold:#E8A530; --beige:#FEFBE2;
+  --card:rgba(255,255,255,.06); --line:rgba(254,251,226,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--dmg);color:var(--beige);font-family:Calibri,"Segoe UI",system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Cambria,Georgia,serif;font-weight:700;line-height:1.15}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+/* NAV */
+nav{position:sticky;top:0;z-index:20;background:rgba(1,60,74,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.navin{display:flex;gap:6px;overflow-x:auto;padding:12px 20px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navin::-webkit-scrollbar{display:none}
+nav a{flex:none;color:var(--beige);text-decoration:none;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);opacity:.8;transition:.2s}
+nav a.on,nav a:hover{background:var(--gold);color:var(--dmg);border-color:var(--gold);opacity:1;font-weight:700}
+/* HERO */
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(63,186,181,.35),transparent 65%);top:-140px;right:-120px}
+.brandrow{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.logo{width:58px;height:58px;border-radius:50%;background:var(--beige);color:var(--dmg);display:grid;place-items:center;font-family:Cambria,Georgia,serif;font-weight:700;font-size:22px;box-shadow:0 0 0 4px rgba(232,165,48,.5)}
+.tag{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--verd);font-weight:700}
+.hero h1{font-size:clamp(34px,7vw,58px)}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{max-width:560px;margin-top:14px;font-size:17px;opacity:.85}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:999px;font-size:13px}
+/* SECTIONS */
+section{padding:48px 0;border-top:1px solid var(--line)}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:22px}
+.num{font-family:Cambria,Georgia,serif;font-size:44px;color:var(--gold);line-height:1}
+.sh h2{font-size:15px;letter-spacing:.2em;text-transform:uppercase}
+.glass{background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);border-radius:20px;box-shadow:0 18px 40px -18px rgba(0,0,0,.55);backdrop-filter:blur(10px)}
+/* OBJETIVO */
+.obj{padding:26px}
+.obj h3{font-size:26px;margin-bottom:8px}
+.obj h3 em{color:var(--gold);font-style:normal}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
+.kpi{background:var(--mg);border-radius:16px;padding:16px}
+.kpi b{display:block;font-family:Cambria,Georgia,serif;font-size:28px;color:var(--verd)}
+.kpi span{font-size:13px;opacity:.8}
+/* CALENDARIO */
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:16px;font-size:13px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dow{text-align:center;font-size:11px;letter-spacing:.12em;opacity:.6;padding-bottom:4px}
+.day{aspect-ratio:1/1.05;border-radius:12px;background:rgba(255,255,255,.04);padding:6px;font-size:13px;position:relative;border:1px solid transparent}
+.day.empty{background:none}
+.day.post{background:var(--mg);cursor:pointer;border-color:rgba(63,186,181,.35);transition:.15s}
+.day.post:hover{transform:translateY(-2px);border-color:var(--gold)}
+.day .d{font-weight:700}
+.day .dot{position:absolute;left:6px;right:6px;bottom:6px;height:5px;border-radius:4px}
+.day .fm{position:absolute;top:6px;right:6px;font-size:10px;opacity:.85}
+.hint{font-size:13px;opacity:.7;margin-top:12px}
+/* FEED */
+.phone{max-width:380px;margin:0 auto;background:#0b0b0b;border-radius:34px;padding:14px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+.ig{background:#fff;color:#111;border-radius:24px;overflow:hidden}
+.igtop{display:flex;align-items:center;gap:14px;padding:16px}
+.igav{width:64px;height:64px;border-radius:50%;background:var(--dmg);color:var(--beige);display:grid;place-items:center;font-family:Cambria,Georgia,serif;font-weight:700;font-size:22px;outline:3px solid #e1306c;outline-offset:2px}
+.igst{display:flex;gap:16px;font-size:13px;text-align:center}
+.igst b{display:block;font-size:15px}
+.igbio{padding:0 16px 12px;font-size:13px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.tile{aspect-ratio:4/5;position:relative;display:flex;align-items:flex-end;padding:8px;color:#fff;font-size:11px;font-weight:700;line-height:1.2;cursor:pointer}
+.tile .ic{position:absolute;top:6px;right:7px;font-size:12px}
+.tile.old{filter:grayscale(.4) brightness(.8)}
+/* DISTRIBUCION */
+.dist{padding:24px;display:grid;gap:16px}
+.bar{display:grid;grid-template-columns:110px 1fr 30px;align-items:center;gap:10px;font-size:14px}
+.track{height:12px;background:rgba(255,255,255,.08);border-radius:8px;overflow:hidden}
+.fill{height:100%;border-radius:8px}
+.weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:8px}
+.wk{background:var(--mg);border-radius:14px;padding:12px;font-size:13px}
+.wk b{display:block;color:var(--gold);font-family:Cambria,Georgia,serif;font-size:15px;margin-bottom:4px}
+/* FECHAS */
+.dates{display:grid;gap:12px}
+.date{display:flex;gap:16px;align-items:center;padding:16px 18px}
+.date .dd{min-width:58px;text-align:center;background:var(--gold);color:var(--dmg);border-radius:14px;padding:8px 0;font-family:Cambria,Georgia,serif;font-weight:700;line-height:1.1}
+.date .dd small{display:block;font-size:11px;letter-spacing:.1em}
+.date .dd big{font-size:24px}
+.date p{font-size:14px;opacity:.8}
+/* APROBAR */
+.approve{text-align:center;padding:36px 24px}
+.approve h3{font-size:28px;margin-bottom:8px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+.btn{display:inline-block;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.g{background:var(--gold);color:var(--dmg)}
+.btn.o{border:1.5px solid var(--verd);color:var(--beige)}
+footer{text-align:center;padding:30px 20px 40px;font-size:12px;letter-spacing:.18em;opacity:.6}
+/* MODAL */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:flex-end;justify-content:center;z-index:50}
+.ov.show{display:flex}
+.sheet{background:var(--mg);width:100%;max-width:520px;border-radius:24px 24px 0 0;padding:24px;max-height:88vh;overflow:auto;animation:up .25s ease}
+@media(min-width:700px){.ov{align-items:center}.sheet{border-radius:24px}}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.sheet .prev{aspect-ratio:4/5;max-height:300px;width:auto;margin:0 auto 16px;border-radius:16px;display:flex;align-items:flex-end;padding:16px;color:#fff;font-family:Cambria,Georgia,serif;font-size:20px;font-weight:700}
+.sheet h3{font-size:22px;margin-bottom:10px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.lbl{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--verd);font-weight:700;margin-top:14px}
+.copy{background:rgba(0,0,0,.18);border-radius:12px;padding:12px;font-size:14px;margin-top:6px;white-space:pre-line}
+.close{float:right;background:none;border:none;color:var(--beige);font-size:26px;cursor:pointer;line-height:1}
+.st{font-size:12px;padding:4px 10px;border-radius:999px;font-weight:700}
+.day.post{display:flex;flex-direction:column;justify-content:space-between}
+.fmi{position:absolute;top:5px;right:5px;width:17px;height:17px;color:var(--gold)}
+.fmi svg,.lfmt svg{width:100%;height:100%;display:block}
+.pls{display:flex;gap:2px;flex-wrap:wrap}
+.pb{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:5px}.pb svg{width:62%;height:62%;display:block}
+.plrow{display:flex;gap:5px;align-items:center;margin-top:4px}
+.plrow .pb{width:22px;height:22px;border-radius:6px}
+.lfmt{display:inline-block;width:15px;height:15px;vertical-align:-3px;color:var(--gold);margin-right:4px}
+.sr{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;font-size:9px;font-weight:800;color:var(--beige);background:var(--dmg);box-shadow:0 0 0 2px #D6249F;margin-left:5px;vertical-align:1px}
+.day.sonly{background:rgba(214,36,159,.12);border-color:rgba(214,36,159,.45)}
+.srow{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 8px;scroll-snap-type:x mandatory}
+.sframe{flex:none;width:150px;aspect-ratio:9/16;border-radius:14px;background:linear-gradient(170deg,#034D59,#01262f);position:relative;padding:22px 10px 10px;display:flex;flex-direction:column;justify-content:center;gap:8px;scroll-snap-align:start;box-shadow:0 12px 26px -14px rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.12)}
+.sbars{position:absolute;top:7px;left:8px;right:8px;display:flex;gap:3px}.sbars i{flex:1;height:2px;border-radius:2px;background:rgba(255,255,255,.3)}.sbars i.f{background:#fff}
+.shd{position:absolute;top:14px;left:8px;display:flex;align-items:center;gap:5px;font-size:10px;font-weight:700}
+.stxt{font-family:Cambria,Georgia,serif;font-weight:700;font-size:15px;line-height:1.2;text-align:center}
+.sstk{align-self:center;background:#fff;color:#111;font-size:10px;font-weight:700;padding:5px 8px;border-radius:8px;text-align:center}
+.svis{position:absolute;bottom:8px;left:8px;right:8px;font-size:10px;opacity:.7;text-align:center;line-height:1.25}
+.igvid{position:relative;aspect-ratio:9/16;max-height:520px;width:100%;background:#000}
+.drv{position:absolute;inset:0;width:100%;height:100%;border:0}
+.igvid .badge{position:absolute;top:12px;left:12px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;padding:4px 10px;border-radius:999px;pointer-events:none}
+.sframe.svid{width:190px;padding:0;background:#000;overflow:hidden}
+.vt{display:inline-flex;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:999px;padding:4px;margin-bottom:16px}
+.vt button{background:none;border:none;color:var(--beige);padding:8px 16px;border-radius:999px;font-size:14px;cursor:pointer;font-family:inherit}
+.vt button.on{background:var(--gold);color:var(--dmg);font-weight:700}
+.list{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.li{display:flex;gap:14px;align-items:center;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px 14px;cursor:pointer;box-shadow:0 12px 26px -16px rgba(0,0,0,.6)}
+.li .dd{min-width:50px;text-align:center;background:var(--gold);color:var(--dmg);border-radius:12px;padding:6px 0;font-family:Cambria,Georgia,serif;font-weight:700;line-height:1.1}
+.li .dd small{display:block;font-size:10px;letter-spacing:.1em}.li .dd big{font-size:20px}
+.li .lh{font-size:13px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.li .arr{font-size:26px;color:var(--gold)}
+.igpost{background:#fff;color:#111;border-radius:16px;overflow:hidden;margin:14px 0 4px;box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
+.ighd{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:14px}
+.igmini{width:30px;height:30px;border-radius:50%;background:var(--dmg);color:var(--beige);display:grid;place-items:center;font-size:11px;font-weight:700;font-family:Cambria,Georgia,serif}
+.igmedia{aspect-ratio:4/5;position:relative;display:flex;align-items:flex-end;padding:18px;color:#fff;font-family:Cambria,Georgia,serif;font-size:22px;font-weight:700}
+.igmedia.reel{aspect-ratio:9/14;max-height:460px;width:100%}
+.igmedia .play{position:absolute;inset:0;display:grid;place-items:center;font-size:46px;opacity:.85}
+.igmedia .badge{position:absolute;top:12px;right:12px;background:rgba(0,0,0,.45);font-family:Calibri,system-ui,sans-serif;font-size:12px;padding:4px 10px;border-radius:999px}
+.dots{display:flex;justify-content:center;gap:5px;padding-top:10px}.dots i{width:6px;height:6px;border-radius:50%;background:#ccc}.dots i.a{background:#0095f6}
+.igact{display:flex;padding:10px 12px 4px;font-size:20px}
+.igcap{padding:0 12px 14px;font-size:14px;line-height:1.45}
+.scenes{display:grid;gap:8px;margin-top:6px}
+.scene{display:flex;gap:12px;background:rgba(0,0,0,.18);border-radius:12px;padding:12px;font-size:14px}
+.sn{flex:none;width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--dmg);display:grid;place-items:center;font-weight:700;font-size:13px}
+.stime{font-size:12px;color:var(--verd);font-weight:700;letter-spacing:.08em}
+.sv{margin-top:2px}.sv b{color:var(--gold);font-weight:700}
+.pbtns{display:grid;gap:10px;margin-top:22px}.pbtns .btn{text-align:center}
+.pnav{display:flex;justify-content:space-between;margin-top:16px}
+.pnav button{background:none;border:1px solid var(--line);color:var(--beige);padding:8px 14px;border-radius:999px;cursor:pointer;font-family:inherit}
+@media(max-width:560px){.day .sr{width:13px;height:13px;font-size:7px;margin-left:0;box-shadow:0 0 0 1.5px #D6249F}.cal{gap:4px}.day.post{padding:4px 3px 4px 4px}.fmi{width:13px;height:13px;top:4px;right:3px}.pls .pb{width:13px;height:13px;border-radius:4px}.pls{gap:1px}.weeks{grid-template-columns:repeat(2,1fr)}.bar{grid-template-columns:90px 1fr 24px}.day{font-size:11px;padding:4px}.day .fm{font-size:9px}}
+</style>
+</head>
+<body>
+
+<nav><div class="navin">
+  <a href="#inicio" class="on">Inicio</a>
+  <a href="#objetivo">Objetivo</a>
+  <a href="#calendario">Calendario</a>
+  <a href="#feed">Feed</a>
+  <a href="#distribucion">Distribución</a>
+  <a href="#fechas">Fechas clave</a>
+  <a href="#aprobar">Aprobar</a>
+</div></nav>
+
+<header class="hero" id="inicio"><div class="wrap">
+  <div class="brandrow">
+    <div class="logo">BL</div>
+    <div><div class="tag">Plan de contenido</div><div style="font-size:15px;opacity:.85">Boutique Luna · @boutiqueluna.rd</div></div>
+  </div>
+  <h1>Diciembre<br><span>la temporada de regalar</span></h1>
+  <p class="lead">Este mes convertimos la atención de la temporada en visitas a la tienda: menos "mira lo que tenemos" y más "esto es lo que vas a regalar".</p>
+  <div class="chips">
+    <span class="chip">📅 14 publicaciones</span><span class="chip">🎬 6 reels</span><span class="chip">🖼️ 5 carruseles</span><span class="chip">📸 3 fotos</span>
+  </div>
+</div></header>
+
+<section id="objetivo"><div class="wrap">
+  <div class="sh"><span class="num">01</span><h2>Objetivo del mes</h2></div>
+  <div class="glass obj">
+    <h3>Ser la <em>primera opción para regalar</em> en San Francisco de Macorís</h3>
+    <p style="opacity:.85">Vamos a mostrar regalos por persona y por presupuesto, enseñar el empaque de la tienda y dar razones para visitarla antes del 24.</p>
+    <div class="kpis">
+      <div class="kpi"><b>+25%</b><span>mensajes por WhatsApp</span></div>
+      <div class="kpi"><b>40K</b><span>alcance de los reels</span></div>
+      <div class="kpi"><b>+600</b><span>seguidores nuevos</span></div>
+      <div class="kpi"><b>3</b><span>campañas de temporada</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="calendario"><div class="wrap">
+  <div class="sh"><span class="num">02</span><h2>Calendario</h2></div>
+  <div class="legend">
+    <span><i style="background:var(--gold)"></i>Venta</span>
+    <span><i style="background:var(--verd)"></i>Valor / educativo</span>
+    <span><i style="background:#E86A6A"></i>Conexión / marca</span>
+  </div>
+  <div class="legend" id="leg2"></div>
+  <div class="vt"><button data-v="mes" class="on" onclick="setView('mes')">📅 Mes</button><button data-v="lista" onclick="setView('lista')">📋 Día por día</button></div>
+  <div class="cal" id="cal"></div>
+  <div class="list" id="list" style="display:none"></div>
+  <p class="hint">👆 Toca un día para ver la publicación como se verá en Instagram, con su copy y su guion.</p>
+</div></section>
+
+<section id="feed"><div class="wrap">
+  <div class="sh"><span class="num">03</span><h2>Así se verá tu feed</h2></div>
+  <div class="phone"><div class="ig">
+    <div class="igtop">
+      <div class="igav">BL</div>
+      <div class="igst"><div><b>312</b>posts</div><div><b>8.4K</b>seguidores</div><div><b>210</b>seguidos</div></div>
+    </div>
+    <div class="igbio"><b>Boutique Luna</b><br>Regalos y accesorios que se recuerdan ✨<br>📍 San Francisco de Macorís</div>
+    <div class="grid3" id="grid"></div>
+  </div></div>
+  <p class="hint" style="text-align:center">Las publicaciones nuevas están arriba; las de antes del mes aparecen en gris.</p>
+</div></section>
+
+<section id="distribucion"><div class="wrap">
+  <div class="sh"><span class="num">04</span><h2>Distribución</h2></div>
+  <div class="glass dist" id="dist"></div>
+</div></section>
+
+<section id="fechas"><div class="wrap">
+  <div class="sh"><span class="num">05</span><h2>Fechas clave</h2></div>
+  <div class="dates">
+    <div class="glass date"><div class="dd"><small>DIC</small><big>08</big></div><div><b>Lanzamiento "Guía de regalos"</b><p>Carrusel y reel con regalos por persona: mamá, pareja, amiga y jefe.</p></div></div>
+    <div class="glass date"><div class="dd"><small>DIC</small><big>15</big></div><div><b>Empaque gratis</b><p>Promoción: todo regalo sale envuelto. Se anuncia en reel y en historias.</p></div></div>
+    <div class="glass date"><div class="dd"><small>DIC</small><big>21</big></div><div><b>Última semana para regalar</b><p>Contenido con urgencia, horarios extendidos y entrega rápida.</p></div></div>
+    <div class="glass date"><div class="dd"><small>DIC</small><big>31</big></div><div><b>Cierre de año</b><p>Agradecimiento a los clientes y un adelanto de enero.</p></div></div>
+  </div>
+</div></section>
+
+<section id="aprobar"><div class="wrap">
+  <div class="glass approve">
+    <div class="tag" style="margin-bottom:10px">Último paso</div>
+    <h3>¿Todo listo para diciembre?</h3>
+    <p style="opacity:.85">Apruébalo con un toque o dinos qué quieres cambiar.</p>
+    <div class="btns">
+      <a class="btn g" target="_blank" href="https://wa.me/18297579898?text=Hola%2C%20apruebo%20el%20calendario%20de%20diciembre%20de%20Boutique%20Luna%20%E2%9C%85">✅ Aprobar calendario</a>
+      <a class="btn o" target="_blank" href="https://wa.me/18297579898?text=Hola%2C%20tengo%20cambios%20en%20el%20calendario%20de%20diciembre%3A%20">✏️ Tengo cambios</a>
+    </div>
+  </div>
+</div></section>
+
+<footer>THE MARKS BUSINESS · LA MARCA DE LOS NEGOCIOS</footer>
+
+<div class="ov" id="ov"><div class="sheet" id="sheet"></div></div>
+
+<script>
+const T={venta:{c:"#E8A530",n:"Venta"},valor:{c:"#3FBAB5",n:"Valor"},conexion:{c:"#E86A6A",n:"Conexión"}};
+const F={Reel:"🎬",Carrusel:"🖼️",Foto:"📸"};
+const posts=[
+ {d:1,f:"Reel",t:"conexion",title:"Así se prepara Luna para diciembre",hook:"Estamos a esto de que empiece la locura de diciembre…",copy:"Llegó el mes favorito de la tienda 🎄\nTe enseñamos cómo nos preparamos para que encuentres el regalo perfecto.",cta:"Guarda este reel y vuelve cuando busques regalo",hora:"7:00 p.m.",st:"Aprobado"},
+ {d:3,f:"Carrusel",t:"valor",title:"5 regalos que nadie devuelve",hook:"No te lo queríamos decir tan directo, pero ese regalo lo van a devolver",copy:"Si no sabes qué regalar, empieza por aquí 👇\nCinco regalos que siempre se quedan.",cta:"Envíaselo a quien te va a regalar",hora:"12:00 p.m.",st:"En diseño"},
+ {d:5,f:"Foto",t:"venta",title:"Nueva colección de bolsos",hook:"Recién llegados",copy:"La colección que se va a ver en todas las fotos de Navidad ✨",cta:"Escríbenos al WhatsApp",hora:"6:00 p.m.",st:"Aprobado"},
+ {d:8,f:"Carrusel",t:"venta",title:"Guía de regalos por persona",hook:"WTF con lo difícil que es regalarle a tu mamá",copy:"Hicimos la guía: mamá, pareja, amiga y jefe.\nCon precios para cada presupuesto.",cta:"Guárdalo para tu lista",hora:"7:00 p.m.",st:"En diseño"},
+ {d:10,f:"Reel",t:"conexion",title:"Todo lo que encuentras esta Navidad",hook:"Si este diciembre no sabes qué regalar, quédate hasta el final",copy:"Un recorrido rápido por la tienda para que veas todo lo que tenemos esta Navidad 🎄\nBolsos, accesorios, cajas de regalo y detalles para todos los presupuestos.",cta:"Guárdalo y escríbenos por WhatsApp para apartar",hora:"7:30 p.m.",st:"Listo para revisar",video:"1OZl2Kkt3zBsidnd568J_KAsgWHx4KbcX"},
+ {d:12,f:"Reel",t:"valor",title:"Regalos por menos de RD$1,500",hook:"Con RD$1,500 sí se queda bien",copy:"Opciones bonitas que no rompen el presupuesto 💸",cta:"Visítanos o escríbenos",hora:"12:30 p.m.",st:"Por grabar"},
+ {d:15,f:"Reel",t:"venta",title:"Empaque gratis toda la semana",hook:"Esta semana tu regalo sale envuelto gratis",copy:"Del 15 al 21 de diciembre todo regalo sale envuelto, sin costo 🎁",cta:"Ven a la tienda esta semana",hora:"7:00 p.m.",st:"Por grabar"},
+ {d:17,f:"Carrusel",t:"valor",title:"Cómo armar una caja de regalo",hook:"Pasa de regalo simple a regalo inolvidable en 4 pasos",copy:"Te mostramos cómo combinar productos para un regalo completo.",cta:"Guárdalo",hora:"12:00 p.m.",st:"En diseño"},
+ {d:19,f:"Foto",t:"conexion",title:"Nuestro equipo",hook:"Las caras detrás de tus regalos",copy:"Gracias a este equipo cada diciembre es posible 💛",cta:"Déjales un saludo",hora:"6:00 p.m.",st:"Por grabar"},
+ {d:21,f:"Reel",t:"venta",title:"Última semana para regalar",hook:"Quedan 3 días y todavía no tienes el regalo…",copy:"Horario extendido hasta el 24. Te ayudamos a escoger en 5 minutos.",cta:"Escríbenos ahora",hora:"7:00 p.m.",st:"Por grabar"},
+ {d:23,f:"Carrusel",t:"venta",title:"Regalos de último minuto",hook:"Para los que lo dejan todo para el final (sin juzgar)",copy:"Lo que todavía tenemos disponible y listo para llevar.",cta:"Pasa hoy por la tienda",hora:"11:00 a.m.",st:"En diseño"},
+ {d:24,f:"Foto",t:"conexion",title:"Feliz Nochebuena",hook:"De nuestra familia a la tuya",copy:"Gracias por dejarnos ser parte de tus regalos este año 🎄",cta:"—",hora:"10:00 a.m.",st:"Aprobado"},
+ {d:28,f:"Reel",t:"conexion",title:"Lo que nos regalaste este año",hook:"Este año ustedes nos dieron más de lo que imaginamos",copy:"Un recorrido por los mejores momentos del 2026 💛",cta:"Cuéntanos tu favorito",hora:"7:00 p.m.",st:"Por grabar"},
+ {d:31,f:"Carrusel",t:"valor",title:"Adelanto de enero",hook:"Lo que viene en enero te va a encantar",copy:"Un adelanto de lo nuevo que llega a la tienda.",cta:"Activa las notificaciones",hora:"11:00 a.m.",st:"En diseño"}
+];
+// Guiones (reels), diapositivas (carruseles) y descripción (fotos)
+const extra={
+ 1:{dur:"25 s",guion:[["0–3 s","Yrosca entra a la tienda con las luces apagadas; se encienden de golpe","Texto: \"Estamos a esto de que empiece diciembre…\""],["3–12 s","Tomas rápidas: cajas abriéndose, lazos, vitrinas llenándose","Voz: \"Llevamos semanas preparando todo para ti\""],["12–20 s","La dueña acomoda la vitrina principal y mira a cámara","Voz: \"Este año quisimos que regalar fuera fácil\""],["20–25 s","Toma abierta de la tienda terminada","Texto: \"Diciembre empieza aquí ✨ · Guarda este reel\""]]},
+ 10:{dur:"30 s",guion:[["0–3 s","Plano en movimiento entrando por la puerta con un regalo en la mano","Texto en pantalla: \"Si no sabes qué regalar, quédate hasta el final\""],["3–10 s","Recorrido por la sección de bolsos; cortes rápidos al ritmo de la música","Voz: \"Para la que lo tiene todo: bolsos de la nueva colección\""],["10–17 s","Mesa de accesorios: aretes, relojes, billeteras","Voz: \"Para los detalles: desde RD$500\""],["17–24 s","Las manos arman una caja de regalo y la cierran con lazo","Voz: \"Y si no te decides, te armamos la caja\""],["24–30 s","La dueña sonríe a cámara frente a la vitrina","Voz: \"Todo esto te espera esta Navidad. Escríbenos y te lo apartamos\" · Texto: logo + WhatsApp"]]},
+ 12:{dur:"20 s",guion:[["0–3 s","Billete de RD$1,500 en primer plano","Texto: \"Con RD$1,500 sí se queda bien\""],["3–16 s","Cinco productos aparecen uno tras otro con su precio en pantalla","Voz: \"Uno… dos… tres… cuatro… y cinco regalos que caben en tu presupuesto\""],["16–20 s","Los cinco productos juntos en una mesa","Texto: \"¿Cuál regalarías? Escríbenos\""]]},
+ 15:{dur:"18 s",guion:[["0–3 s","Un regalo sin envolver cae sobre el mostrador","Texto: \"Esta semana tu regalo sale envuelto gratis\""],["3–13 s","Time-lapse envolviendo el regalo con papel y lazo de la tienda","Voz: \"Del 15 al 21 de diciembre, todo regalo sale listo para entregar\""],["13–18 s","Regalo terminado en las manos de una clienta","Texto: \"Ven esta semana · Horario en la bio\""]]},
+ 21:{dur:"20 s",guion:[["0–3 s","Calendario con el 24 marcado en rojo","Texto: \"Quedan 3 días y todavía no tienes el regalo…\""],["3–14 s","La asesora le muestra a una clienta tres opciones y la ayuda a elegir","Voz: \"Tranquilo: te ayudamos a escoger en 5 minutos\""],["14–20 s","Clienta saliendo feliz con su bolsa","Texto: \"Horario extendido hasta el 24 · Escríbenos ahora\""]]},
+ 28:{dur:"30 s",guion:[["0–5 s","Fotos y videos de clientes del año pasando rápido","Texto: \"Este año ustedes nos dieron más de lo que imaginamos\""],["5–22 s","Momentos del año: inauguraciones, clientas felices, el equipo","Voz de la dueña: \"Gracias por elegirnos en cada cumpleaños, cada aniversario, cada Navidad\""],["22–30 s","El equipo completo saluda a cámara","Texto: \"Gracias por el 2026 💛 · Cuéntanos tu momento favorito\""]]},
+ 3:{slides:["Portada: \"No te lo queríamos decir tan directo, pero ese regalo lo van a devolver\"","1. Un bolso en tonos neutros: combina con todo","2. Un reloj clásico: nunca pasa de moda","3. Un set de accesorios: fácil de acertar","4. Una caja de regalo personalizada","5. Una tarjeta de regalo: que escojan ellos","Cierre: \"Envíaselo a quien te va a regalar 😉\""]},
+ 8:{slides:["Portada: \"WTF con lo difícil que es regalarle a tu mamá\"","Para mamá: 3 opciones con precio","Para tu pareja: 3 opciones con precio","Para tu amiga: 3 opciones con precio","Para tu jefe: 3 opciones con precio","Cierre: \"Guárdalo para tu lista · Escríbenos para apartar\""]},
+ 17:{slides:["Portada: \"Pasa de regalo simple a regalo inolvidable\"","Paso 1: escoge un producto principal","Paso 2: súmale un detalle pequeño","Paso 3: agrega una tarjeta escrita a mano","Paso 4: nosotros lo envolvemos","Cierre: \"Guárdalo para cuando armes tu regalo\""]},
+ 23:{slides:["Portada: \"Para los que lo dejan todo para el final (sin juzgar)\"","Lo que tenemos disponible hoy","Regalos listos para llevar","Horario extendido","Cierre: \"Pasa hoy por la tienda\""]},
+ 31:{slides:["Portada: \"Lo que viene en enero te va a encantar\"","Adelanto 1: nueva colección (foto difuminada)","Adelanto 2: nueva sección de la tienda","Cierre: \"Activa las notificaciones para no perderte nada\""]},
+ 5:{foto:"Foto de producto: tres bolsos de la nueva colección sobre una mesa de madera con luces cálidas de fondo."},
+ 19:{foto:"Foto grupal del equipo frente a la vitrina decorada, con gorros navideños y sonrisas naturales."},
+ 24:{foto:"Foto del árbol de la tienda con regalos envueltos y una tarjeta escrita a mano que dice \"Feliz Nochebuena\"."}
+};
+// Historias: cada cuadro = [lo que se ve, texto en pantalla, sticker]
+const stories={
+ 2:[["Video de la vitrina encendiéndose","Diciembre llegó a Luna ✨","","1hnQgf8wTIQIZlpnrAIfZ5Un8KKkYPKj5"],["Foto de 3 bolsos nuevos","¿Cuál te llevarías?","Encuesta: Negro / Beige / Rojo"],["La dueña habla a cámara","Mañana les enseño algo que les va a servir","Cuenta regresiva: Guía de regalos"]],
+ 5:[["Unboxing de la nueva colección","Acaba de llegar 📦",""],["Detalle de un bolso","Disponible en 3 colores","Sticker de enlace: WhatsApp"]],
+ 10:[["Clip del reel de hoy","Nuevo reel: todo lo que encuentras esta Navidad","Compartir publicación"],["Foto de cajas de regalo","¿Para quién estás buscando regalo?","Pregunta abierta"]],
+ 15:[["Mostrador con papel de regalo","Esta semana: empaque GRATIS 🎁",""],["Time-lapse envolviendo","Del 15 al 21 de diciembre","Cuenta regresiva: 21 dic"],["Horario de la tienda","Te esperamos","Sticker de ubicación"]],
+ 20:[["Tienda llena de clientes","Así está Luna hoy 🔥",""],["Clienta saliendo con su bolsa","Tú puedes ser la próxima","Sticker de enlace: WhatsApp"]],
+ 24:[["Equipo con gorros navideños","¡Feliz Nochebuena!",""],["Horario especial del día","Hoy abrimos hasta las 3:00 p.m.",""]]
+};
+const stC={"Listo para revisar":"#B9A6F0","Aprobado":"#3FBAB5","En diseño":"#E8A530","Por grabar":"#E86A6A"};
+const WA="18297579898";
+const drv=id=>`<iframe class="drv" src="https://drive.google.com/file/d/${id}/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>`;
+const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const grad=p=>`linear-gradient(160deg,${T[p.t].c} 0%,#034D59 85%)`;
+// Plataformas (íconos de Simple Icons, CC0)
+const P={ig:{n:"Instagram",bg:"radial-gradient(circle at 30% 107%,#FDF497 0%,#FD5949 45%,#D6249F 60%,#285AEB 90%)",d:"M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"},tt:{n:"TikTok",bg:"#000000",d:"M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"},fb:{n:"Facebook",bg:"#0866FF",d:"M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"}};
+const pl=p=>p.pl||(p.f==="Reel"?["ig","tt","fb"]:["ig","fb"]);
+const badge=k=>`<span class="pb" style="background:${P[k].bg}" title="${P[k].n}"><svg viewBox="0 0 24 24" fill="#fff"><path d="${P[k].d}"/></svg></span>`;
+// Íconos de formato
+const ICON={
+ Historia:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" stroke-dasharray="4 2.2"/><path d="M12 8v8M8 12h8"/></svg>`,
+ Reel:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M3 8.5h18M8 3l2.5 5.5M13.5 3l2.5 5.5"/><path d="M10 12.2v5l4.3-2.5z" fill="currentColor"/></svg>`,
+ Carrusel:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="7" width="13" height="14" rx="3"/><path d="M8 4h10a3 3 0 0 1 3 3v10"/></svg>`,
+ Foto:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="9" cy="9.5" r="2"/><path d="M21 16l-5-5-9 10"/></svg>`
+};
+
+document.getElementById('leg2').innerHTML=['Reel','Carrusel','Foto'].map(k=>`<span><span class="lfmt">${ICON[k]}</span>${k}</span>`).join('')+`<span><span class="lfmt">${ICON.Historia}</span>Historias <span class="sr">3</span></span>`+Object.keys(P).map(k=>`<span>${badge(k)} ${P[k].n}</span>`).join('');
+// calendario: dic 2026 empieza martes (lunes primero)
+const cal=document.getElementById('cal');
+["LU","MA","MI","JU","VI","SÁ","DO"].forEach(d=>cal.insertAdjacentHTML('beforeend',`<div class="dow">${d}</div>`));
+cal.insertAdjacentHTML('beforeend','<div class="day empty"></div>');
+for(let d=1;d<=31;d++){
+  const p=posts.find(x=>x.d===d);
+  const sr=stories[d]?`<span class="sr" title="${stories[d].length} historias">${stories[d].length}</span>`:'';
+  if(p) cal.insertAdjacentHTML('beforeend',`<div class="day post" onclick="openP(${d})" style="border-left:3px solid ${T[p.t].c}"><span class="d">${d}</span><span class="fmi">${ICON[p.f]}</span><span class="pls">${pl(p).map(badge).join('')}${sr}</span></div>`);
+  else if(stories[d]) cal.insertAdjacentHTML('beforeend',`<div class="day post sonly" onclick="openP(${d})"><span class="d">${d}</span><span class="fmi">${ICON.Historia}</span><span class="pls">${badge('ig')}${sr}</span></div>`);
+  else cal.insertAdjacentHTML('beforeend',`<div class="day"><span class="d" style="opacity:.45">${d}</span></div>`);
+}
+
+// feed
+const grid=document.getElementById('grid');
+[...posts].reverse().forEach(p=>grid.insertAdjacentHTML('beforeend',`<div class="tile" style="background:${grad(p)}" onclick="openP(${p.d})"><span class="ic">${F[p.f]}</span>${p.title}</div>`));
+["#7a6a5a","#5b6b73","#8a7f70"].forEach(c=>grid.insertAdjacentHTML('beforeend',`<div class="tile old" style="background:${c}">Noviembre</div>`));
+
+// distribución
+const dist=document.getElementById('dist');
+const tot=posts.length;
+let h='<b style="font-family:Cambria,Georgia,serif;font-size:18px">Por formato</b>';
+["Reel","Carrusel","Foto"].forEach((f,i)=>{const n=posts.filter(p=>p.f===f).length;h+=`<div class="bar"><span>${F[f]} ${f}</span><div class="track"><div class="fill" style="width:${n/tot*100}%;background:${["#E8A530","#3FBAB5","#FEFBE2"][i]}"></div></div><b>${n}</b></div>`});
+h+='<b style="font-family:Cambria,Georgia,serif;font-size:18px;margin-top:8px">Por intención</b>';
+Object.keys(T).forEach(k=>{const n=posts.filter(p=>p.t===k).length;h+=`<div class="bar"><span>${T[k].n}</span><div class="track"><div class="fill" style="width:${n/tot*100}%;background:${T[k].c}"></div></div><b>${n}</b></div>`});
+const wk=[["Semana 1","Arranque de temporada",[1,7]],["Semana 2","Guía de regalos",[8,14]],["Semana 3","Empaque gratis",[15,21]],["Semana 4","Último minuto y cierre",[22,31]]];
+h+='<div class="weeks">'+wk.map(w=>`<div class="wk"><b>${w[0]}</b>${w[1]}<br><span style="opacity:.7">${posts.filter(p=>p.d>=w[2][0]&&p.d<=w[2][1]).length} publicaciones</span></div>`).join('')+'</div>';
+dist.innerHTML=h;
+
+// modal
+const ov=document.getElementById('ov'),sh=document.getElementById('sheet');
+const DIAS=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+const DAYS=[...new Set([...posts.map(p=>p.d),...Object.keys(stories).map(Number)])].sort((a,b)=>a-b);
+function storyHTML(d){
+  const st=stories[d]; if(!st) return '';
+  return `<div class="lbl">Historias de Instagram · ${st.length} cuadros</div>
+  <div class="srow">${st.map((c,k)=>c[3]?`<div class="sframe svid">${drv(c[3])}<div class="sbars" style="z-index:2">${st.map((_,j)=>`<i class="${j<=k?'f':''}"></i>`).join('')}</div></div>`:`<div class="sframe"><div class="sbars">${st.map((_,j)=>`<i class="${j<=k?'f':''}"></i>`).join('')}</div><div class="shd"><span class="igmini" style="width:22px;height:22px;font-size:8px">BL</span>boutiqueluna.rd</div><div class="stxt">${c[1]}</div>${c[2]?`<div class="sstk">${c[2]}</div>`:''}<div class="svis">${c[0]}</div></div>`).join('')}</div>
+  <p class="hint" style="margin-top:6px">← Desliza para ver todos los cuadros</p>`;
+}
+function openP(d){
+  const p=posts.find(x=>x.d===d),x=extra[d]||{};
+  const dia=DIAS[new Date(2026,11,d).getDay()];
+  const k=DAYS.indexOf(d),prev=DAYS[k-1],next=DAYS[k+1];
+  let h=`<button class="close" onclick="closeP()">×</button><div class="tag">${dia} ${d} de diciembre${p?' · '+p.hora:''}</div>`;
+  if(p){
+    let media;
+    if(p.video) media=`<div class="igvid">${drv(p.video)}<span class="badge">🎬 Reel · listo para revisar</span></div>`;
+    else if(p.f==="Reel") media=`<div class="igmedia reel" style="background:${grad(p)}"><span class="play">▶</span><span class="mt">${p.title}</span><span class="badge">🎬 Reel · ${x.dur||""}</span></div>`;
+    else if(p.f==="Carrusel") media=`<div class="igmedia" style="background:${grad(p)}"><span class="mt">${p.title}</span><span class="badge">1/${(x.slides||[]).length}</span></div><div class="dots">${(x.slides||[]).map((_,k)=>`<i class="${k?'':'a'}"></i>`).join('')}</div>`;
+    else media=`<div class="igmedia" style="background:${grad(p)}"><span class="mt">${p.title}</span></div>`;
+    let plan="";
+    if(x.guion) plan=`<div class="lbl">🎬 Guion del reel · ${x.dur}</div><div class="scenes">${x.guion.map((s,k)=>`<div class="scene"><div class="sn">${k+1}</div><div><div class="stime">${s[0]}</div><div class="sv"><b>Lo que se ve:</b> ${s[1]}</div><div class="sv"><b>Lo que se dice:</b> ${s[2]}</div></div></div>`).join('')}</div>`;
+    if(x.slides) plan=`<div class="lbl">🖼️ Diapositivas del carrusel</div><div class="scenes">${x.slides.map((s,k)=>`<div class="scene"><div class="sn">${k+1}</div><div class="sv">${s}</div></div>`).join('')}</div>`;
+    if(x.foto) plan=`<div class="lbl">📸 Qué se verá en la foto</div><div class="copy">${x.foto}</div>`;
+    h+=`<h3 style="margin-top:6px">${p.title}</h3>
+    <div class="meta"><span class="chip"><span class="lfmt">${ICON[p.f]}</span>${p.f}</span><span class="chip" style="border-color:${T[p.t].c}">${T[p.t].n}</span><span class="st" style="background:${stC[p.st]};color:#013C4A">${p.st}</span></div>
+    <div class="plrow" style="font-size:13px;opacity:.9">Se publica en: ${pl(p).map(k=>badge(k)+' '+P[k].n).join(' · ')}</div>
+    <div class="igpost"><div class="ighd"><span class="igmini">BL</span><b>boutiqueluna.rd</b><span style="margin-left:auto">•••</span></div>${media}
+    <div class="igact">♡ &nbsp;💬 &nbsp;✈️<span style="margin-left:auto">🔖</span></div>
+    <div class="igcap"><b>boutiqueluna.rd</b> ${p.copy.replace(/\n/g,'<br>')}<br><span style="color:#00376b">${p.cta}</span></div></div>
+    <div class="lbl">Gancho</div><div class="copy">${p.hook}</div>${plan}
+    <div class="lbl">Llamado a la acción</div><div class="copy">${p.cta}</div>`;
+  } else {
+    h+=`<h3 style="margin-top:6px">Historias del día</h3><div class="plrow" style="font-size:13px;opacity:.9">Se publica en: ${badge('ig')} Instagram (historias)</div>`;
+  }
+  h+=storyHTML(d);
+  const what=p?`la publicación del ${d} de diciembre ("${p.title}")`:`las historias del ${d} de diciembre`;
+  h+=`<div class="pbtns">
+    <a class="btn g" target="_blank" href="${wa(`✅ Apruebo ${what}`)}">✅ Aprobar ${p?'esta publicación':'estas historias'}</a>
+    <a class="btn o" target="_blank" href="${wa(`✏️ Tengo un cambio en ${what}: `)}">✏️ Pedir un cambio</a></div>
+  <div class="pnav">${prev?`<button onclick="openP(${prev})">← Día ${prev}</button>`:'<span></span>'}${next?`<button onclick="openP(${next})">Día ${next} →</button>`:'<span></span>'}</div>`;
+  sh.innerHTML=h;
+  ov.classList.add('show');sh.scrollTop=0;
+}
+// vista lista
+function setView(v){
+  document.getElementById('cal').style.display=v==='mes'?'grid':'none';
+  document.getElementById('list').style.display=v==='lista'?'grid':'none';
+  document.querySelectorAll('.vt button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
+}
+document.getElementById('list').innerHTML=DAYS.map(d=>{const p=posts.find(x=>x.d===d),st=stories[d];const dd=`<div class="dd"><small>${DIAS[new Date(2026,11,d).getDay()].slice(0,3).toUpperCase()}</small><big>${d}</big></div>`;
+ const body=p?`<div style="font-size:12px;opacity:.8"><span class="lfmt">${ICON[p.f]}</span>${p.f} · ${p.hora}</div><b>${p.title}</b><div class="lh">${p.hook}</div><div class="plrow">${pl(p).map(badge).join('')}${st?`<span class="sr" style="margin-left:6px">${st.length}</span><span style="font-size:12px;opacity:.8">historias</span>`:''}</div>`
+ :`<div style="font-size:12px;opacity:.8"><span class="lfmt">${ICON.Historia}</span>Solo historias</div><b>${st.length} historias de Instagram</b><div class="lh">${st[0][1]}</div><div class="plrow">${badge('ig')}</div>`;
+ return `<div class="li" onclick="openP(${d})">${dd}<div style="flex:1;min-width:0">${body}</div><span class="arr">›</span></div>`}).join('');
+function closeP(){ov.classList.remove('show')}
+ov.addEventListener('click',e=>{if(e.target===ov)closeP()});
+
+// nav activa
+const links=[...document.querySelectorAll('nav a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{let i=0;secs.forEach((s,k)=>{if(s.getBoundingClientRect().top<120)i=k});links.forEach((a,k)=>a.classList.toggle('on',k===i))});
+</script>
+</body>
+</html>
